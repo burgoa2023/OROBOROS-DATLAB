@@ -1,0 +1,340 @@
+# PROYECTO: OROBOROS DATALAB
+## Plataforma web de simulación científica y análisis de respirometría
+
+Actúa como un desarrollador senior especializado en Python, simulación matemática, análisis estadístico, visualización científica y desarrollo de interfaces web modernas.
+
+Quiero desarrollar una aplicación web denominada **OROBOROS DATALAB**, orientada a la simulación científica de procesos de respirometría mediante dos cámaras experimentales independientes.
+
+El objetivo es construir un laboratorio virtual interactivo que permita simular el comportamiento de las dos cámaras en tiempo real, incorporar diferentes sustratos y componentes mediante botones y observar cómo cambian las variables experimentales y sus representaciones gráficas conforme avanza el tiempo.
+
+No quiero una página estática ni una simple representación gráfica. Quiero un simulador funcional con un motor matemático en Python.
+
+---
+
+# 1. TECNOLOGÍAS
+
+Utilizar:
+
+- Python como lenguaje principal.
+- NumPy para cálculos matemáticos y operaciones numéricas.
+- SciPy para modelos matemáticos y simulaciones.
+- Pandas para gestión y análisis de datos.
+- Plotly para gráficos científicos interactivos.
+- Streamlit para construir la aplicación web.
+- Statsmodels para análisis estadístico y tendencias.
+
+La arquitectura debe separar claramente:
+- Interfaz gráfica.
+- Motor de simulación.
+- Modelos matemáticos.
+- Gestión de componentes.
+- Análisis estadístico.
+- Almacenamiento y exportación de resultados.
+
+---
+
+# 2. INTERFAZ PRINCIPAL
+
+Diseñar una interfaz profesional de laboratorio científico.
+
+Estilo visual:
+- Tema oscuro.
+- Colores azul eléctrico, cian, blanco y gris.
+- Diseño moderno y minimalista.
+- Paneles organizados.
+- Gráficos amplios y legibles.
+- Indicadores científicos.
+- Animaciones discretas.
+- Diseño adaptable a diferentes resoluciones.
+
+Nombre principal: OROBOROS DATALAB.
+
+Crear una barra lateral de navegación con las siguientes secciones:
+
+1. Dashboard.
+2. Simulación en vivo.
+3. Cámara 1.
+4. Cámara 2.
+5. Sustratos y componentes.
+6. Comparación experimental.
+7. Análisis estadístico.
+8. Historial de simulaciones.
+9. Configuración.
+
+---
+
+# 3. SIMULACIÓN DE LAS DOS CÁMARAS
+
+Esta es la funcionalidad más importante.
+
+Representar visualmente dos cámaras experimentales:
+
+CÁMARA 1:
+- Identificación independiente.
+- Temperatura.
+- Concentración de oxígeno.
+- Consumo de oxígeno.
+- Flujo respiratorio.
+- Estado de simulación.
+- Componentes incorporados.
+
+CÁMARA 2:
+- Los mismos indicadores.
+- Parámetros independientes.
+- Posibilidad de incorporar componentes diferentes.
+- Evolución independiente de sus variables.
+
+Mostrar ambas cámaras simultáneamente en el dashboard.
+
+Cada cámara debe tener sus propios datos, parámetros y comportamiento matemático.
+
+Permitir comparar sus resultados durante una misma simulación.
+
+---
+
+# 4. SIMULACIÓN EN TIEMPO REAL
+
+Implementar un motor de simulación temporal.
+
+Incluir controles:
+
+- INICIAR.
+- PAUSAR.
+- CONTINUAR.
+- REINICIAR.
+- AVANZAR UN INTERVALO.
+- VELOCIDAD DE SIMULACIÓN.
+
+Mostrar un reloj experimental que avance automáticamente.
+
+La simulación debe actualizar los datos y gráficos sin necesidad de recargar toda la página.
+
+Representar la evolución mediante gráficos de líneas dinámicos.
+
+Gráficos principales:
+
+1. Concentración de oxígeno respecto al tiempo.
+2. Flujo de consumo de oxígeno respecto al tiempo.
+3. Comparación del comportamiento de ambas cámaras.
+4. Evolución de las variables después de cada incorporación.
+
+Cada incorporación de un componente debe generar un evento identificable en la línea temporal.
+
+---
+
+# 5. PANEL INTERACTIVO DE SUSTRATOS Y COMPONENTES
+
+Crear una sección donde el usuario pueda agregar componentes a cada cámara mediante botones.
+
+Organizar los componentes en categorías configurables:
+
+- Sustratos respiratorios.
+- ADP.
+- Inhibidores.
+- Desacopladores.
+- Otros componentes experimentales.
+
+Los componentes deben poder agregarse individualmente a la Cámara 1 o Cámara 2.
+
+Al presionar un botón:
+
+1. Registrar el componente incorporado.
+2. Registrar el tiempo experimental de incorporación.
+3. Actualizar el estado de la cámara correspondiente.
+4. Aplicar su efecto mediante el modelo matemático.
+5. Actualizar automáticamente los gráficos.
+6. Mostrar un marcador en la línea temporal.
+7. Guardar el evento en el historial experimental.
+
+Permitir agregar varios componentes sucesivamente.
+
+Permitir visualizar qué componentes se han incorporado y en qué momento.
+
+Incluir la opción de reiniciar el experimento.
+
+IMPORTANTE: No inventar efectos bioquímicos ni constantes experimentales como si fueran datos científicos reales. Los efectos deben estar implementados mediante parámetros configurables, documentados y claramente identificados como valores ilustrativos hasta disponer de datos experimentales validados.
+
+---
+
+# 6. MOTOR MATEMÁTICO
+
+Crear un módulo independiente en Python encargado de calcular la evolución de las variables.
+
+Implementar modelos matemáticos configurables que permitan representar:
+
+- Consumo de oxígeno.
+- Flujo respiratorio.
+- Cambios de concentración.
+- Respuesta a incorporaciones.
+- Variaciones temporales.
+- Diferencias entre las dos cámaras.
+
+Utilizar ecuaciones diferenciales cuando corresponda.
+
+Considerar parámetros como:
+
+- Concentración inicial.
+- Temperatura.
+- Volumen de cámara.
+- Cantidad de muestra.
+- Tiempo experimental.
+- Coeficientes de respuesta.
+- Parámetros específicos de cada componente.
+
+Los parámetros deben poder modificarse desde la interfaz.
+
+Separar los modelos matemáticos de la interfaz para facilitar futuras mejoras.
+
+Documentar las ecuaciones, unidades, supuestos y limitaciones del modelo.
+
+---
+
+# 7. GRÁFICOS Y ANÁLISIS ESTADÍSTICO
+
+Implementar gráficos interactivos con Plotly.
+
+Incluir:
+
+- Gráficos de líneas.
+- Gráficos comparativos.
+- Gráficos de dispersión.
+- Evolución temporal.
+- Indicadores estadísticos.
+
+Calcular:
+
+- Media.
+- Mediana.
+- Desviación estándar.
+- Varianza.
+- Mínimo y máximo.
+- Tendencias.
+- Diferencias porcentuales.
+- Correlaciones cuando sean estadísticamente pertinentes.
+
+Permitir seleccionar intervalos de tiempo y analizar los datos correspondientes.
+
+---
+
+# 8. COMPARACIÓN ENTRE CÁMARAS
+
+Crear una sección donde se comparen los resultados de ambas cámaras.
+
+Mostrar:
+
+- Curvas superpuestas.
+- Diferencias entre concentraciones.
+- Diferencias en flujo respiratorio.
+- Componentes agregados en cada cámara.
+- Evolución temporal comparativa.
+- Resumen estadístico.
+
+Permitir que una cámara tenga una combinación de componentes diferente de la otra.
+
+---
+
+# 9. HISTORIAL Y EXPORTACIÓN
+
+Implementar un historial de experimentos.
+
+Guardar:
+- Fecha y hora.
+- Parámetros iniciales.
+- Componentes incorporados.
+- Eventos experimentales.
+- Datos temporales.
+- Resultados estadísticos.
+
+Permitir exportar resultados en:
+- CSV.
+- Excel.
+- JSON.
+
+---
+
+# 10. REQUISITOS DE DESARROLLO
+
+Quiero que el proyecto esté organizado profesionalmente.
+
+Propuesta de estructura:
+
+oroboros_datlab/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── simulation/
+│   ├── engine.py
+│   ├── chamber.py
+│   ├── models.py
+│   └── components.py
+│
+├── analytics/
+│   ├── statistics.py
+│   └── comparison.py
+│
+├── interface/
+│   ├── dashboard.py
+│   ├── live_simulation.py
+│   ├── chamber_views.py
+│   ├── components_panel.py
+│   └── charts.py
+│
+├── data/
+│   └── experiments/
+│
+└── utils/
+    ├── export.py
+    └── configuration.py
+
+Puedes mejorar la estructura si existe una alternativa técnicamente superior.
+
+---
+
+# 11. PRIORIDAD DE IMPLEMENTACIÓN
+
+No desarrollar todo de golpe.
+
+Primera fase: construir una versión funcional con:
+
+1. Interfaz principal.
+2. Barra lateral de navegación.
+3. Dos cámaras visualizadas simultáneamente.
+4. Simulación temporal en vivo.
+5. Botones de iniciar, pausar y reiniciar.
+6. Panel para incorporar sustratos y componentes.
+7. Gráfico dinámico de concentración de oxígeno.
+8. Gráfico dinámico de flujo respiratorio.
+9. Comparación entre las dos cámaras.
+10. Registro de eventos en la línea temporal.
+
+Segunda fase: incorporar modelos matemáticos más completos, análisis estadístico, historial y exportación.
+
+---
+
+# 12. INSTRUCCIONES PARA CODEX
+
+Antes de comenzar:
+
+1. Inspecciona el repositorio y sus archivos existentes.
+2. Comprueba las dependencias y el entorno Python.
+3. Respeta los archivos y configuraciones que ya existan.
+4. No sobrescribas código funcional sin necesidad.
+
+Después:
+
+- Implementa el proyecto por módulos.
+- Escribe código funcional, no pseudocódigo.
+- Comprueba que las dependencias estén instaladas.
+- Ejecuta la aplicación.
+- Corrige errores.
+- Comprueba que los controles funcionen.
+- Verifica que ambas cámaras evolucionen independientemente.
+- Comprueba que agregar componentes actualice los gráficos y el historial.
+
+Prioriza una primera versión estable y funcional antes de ampliar las características.
+
+El resultado debe sentirse como un software científico de laboratorio, no como una plantilla genérica de administración.
+
+**OBJETIVO FINAL: OROBOROS DATALAB debe permitir ejecutar un experimento virtual en dos cámaras, incorporar diferentes componentes durante la simulación y observar en tiempo real cómo evolucionan las variables científicas y estadísticas.**

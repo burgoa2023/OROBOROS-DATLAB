@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/experiments/*.json
+!data/experiments/.gitkeep
+.DS_Store
+Thumbs.db
+cloudflared.exe
+*.zip
+*.log
