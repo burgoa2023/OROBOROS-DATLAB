@@ -2,6 +2,12 @@
 
 **Plataforma web de simulación científica y análisis de respirometría.**
 
+El repositorio también incluye una [interfaz docente basada en DatLab 7.4](web/README.md)
+en `web/`, desarrollada con React y TypeScript. Permite practicar Graph, Marks,
+eventos y calibración en el navegador. [Ver demo](https://ales1404.github.io/oroboros_VersionAS/).
+Se ejecuta de forma autónoma con su modelo docente; la integración con el motor
+de Python del equipo se puede evaluar a partir de esta versión.
+
 OROBOROS DATALAB es un laboratorio virtual interactivo con dos cámaras
 experimentales independientes. Permite iniciar un ensayo, incorporar sustratos,
 ADP, inhibidores y desacopladores en cada cámara, y observar en tiempo real cómo
